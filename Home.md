@@ -1,0 +1,3 @@
+## Game Design Blogpost 1
+
+Hey gamers! My name is Sammy, I'm a sophomore majoring in Computer Science and Data Science, as well as a certificate in Game Design. For this class, I'd prefer making a video game, but would not mind making a board game as well, as I made a board game with my previous group for game design I and have been learning a bit of Unity over the summer. As for roles, I believe I have the skillset to fulfill the designer, producer or programmer role (though I would prefer to have someone more proficient in Unity be the programmer).
